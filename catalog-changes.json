@@ -1,8 +1,23 @@
 {
   "version": 1,
   "startedAt": "2026-11-02T17:27:34+09:00",
-  "updatedAt": "2026-12-01T18:06:56+09:00",
+  "updatedAt": "2026-12-04T10:05:52+09:00",
   "events": [
+    {
+      "id": "a1f4ea319eaffd7f1e63710e",
+      "transition": "a1f4ea319eaffd7f1e63710e",
+      "at": "2026-12-04T10:05:52+09:00",
+      "code": "AUTO_ONEP_O13_D8EC994445",
+      "type": "added",
+      "titleKo": "제일복권 THE 원피스 -ROMANCE DAWN-",
+      "titleJp": "一番くじ THE ONE PIECE -ROMANCE DAWN-",
+      "franchiseKo": "원피스",
+      "summary": "새 쿠지 정보가 추가됐습니다.",
+      "before": "",
+      "after": "■발매일: 미정",
+      "sourceUrl": "https://1kuji.com/products/onep_o13",
+      "sequence": 30
+    },
     {
       "id": "6f77c542418564b655f03eda",
       "transition": "c8d49da887479eac134a00a3",
