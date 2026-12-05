@@ -1,8 +1,23 @@
 {
   "version": 1,
   "startedAt": "2026-11-02T17:27:34+09:00",
-  "updatedAt": "2026-12-05T11:06:07+09:00",
+  "updatedAt": "2026-12-05T18:00:04+09:00",
   "events": [
+    {
+      "id": "ec73ec6f4c1034400b2de66d",
+      "transition": "ec73ec6f4c1034400b2de66d",
+      "at": "2026-12-05T18:00:04+09:00",
+      "code": "AUTO_NARUTO11_2_20B8D04A62",
+      "type": "details",
+      "titleKo": "제일복권 나루토 질풍전 비단·각도편(재판매)",
+      "titleJp": "一番くじ NARUTO-ナルト- 疾風伝 飛段・角都編（再販売）",
+      "franchiseKo": "나루토",
+      "summary": "포스터·경품 이미지 또는 상품 설명이 갱신됐습니다.",
+      "before": "",
+      "after": "상품·경품 정보 갱신",
+      "sourceUrl": "https://1kuji.com/products/naruto11-2",
+      "sequence": 35
+    },
     {
       "id": "0288289b40c4ef3c754105eb",
       "transition": "0288289b40c4ef3c754105eb",

@@ -822,6 +822,60 @@
       "translation": "조코 피규어",
       "engine": "google-public-ja-ko+glossary",
       "preparedSource": "ちょこのっこ피규어"
+    },
+    "f3247ee32d1785b5eecab4a1ce7afc871b3a54a490c376c65dc0ac4484fce423": {
+      "source": "一番くじ NARUTO-ナルト- 疾風伝 飛段・角都編（再販売）",
+      "translation": "제일복권 나루토 질풍전 비단·각도편(재판매)",
+      "engine": "google-public-ja-ko+glossary",
+      "preparedSource": "제일복권 나루토 疾風伝 飛段・角都編（재판매）"
+    },
+    "2c80fcbe1295dedf116b8328ea1c1aabfb0cd937596710dc1178b2f288b86c94": {
+      "source": "奈良シカマル MASTERLISE",
+      "translation": "나라 시카마루 MASTERLISE",
+      "engine": "google-public-ja-ko+glossary",
+      "preparedSource": "奈良シカマル MASTERLISE"
+    },
+    "c372eb682c26e99d45f264271dc96142b5f8b7c196df3a4f1040401dde476d1e": {
+      "source": "猿飛アスマ MASTERLISE",
+      "translation": "사루히 아스마 MASTERLISE",
+      "engine": "google-public-ja-ko+glossary",
+      "preparedSource": "猿飛アスマ MASTERLISE"
+    },
+    "a2755527cfa7c06ad2e973b88768ed7a53b8557353bc9b7618ac194c6a2cc299": {
+      "source": "飛段 MASTERLISE",
+      "translation": "비단 MASTERLISE",
+      "engine": "google-public-ja-ko+glossary",
+      "preparedSource": "飛段 MASTERLISE"
+    },
+    "cdcb96741f5dd54afb5ad0a6e9573e753ac0d9cf5eebb2ee9f93fd87ab2e3a73": {
+      "source": "角都 MASTERLISE",
+      "translation": "각도 MASTERLISE",
+      "engine": "google-public-ja-ko+glossary",
+      "preparedSource": "角都 MASTERLISE"
+    },
+    "cc1be7803c57c4e48cd32a8c73f007596fda5ff16ee2b07dcef42b7c4511cda5": {
+      "source": "ラグマット",
+      "translation": "러그 매트",
+      "engine": "google-public-ja-ko+glossary",
+      "preparedSource": "ラグマット"
+    },
+    "e783ce6072fcf5e2d7d028a0389a5a57e0e70725b85e7bb7a7a04b7b19c14966": {
+      "source": "ぽこっとちゃーむ",
+      "translation": "포콧토짱",
+      "engine": "google-public-ja-ko+glossary",
+      "preparedSource": "ぽこっとちゃーむ"
+    },
+    "781c16819182235b602beadabd13791785c0448d6f502f086f1381f72b2423bb": {
+      "source": "-NARUTO 72 series-アクリルチャーム",
+      "translation": "-NARUTO 72 series-아크릴 매력",
+      "engine": "google-public-ja-ko+glossary",
+      "preparedSource": "-NARUTO 72 series-アクリルチャーム"
+    },
+    "5c62c98e514a5e03872865ee4420a8289337109274e68426c969bb305106432d": {
+      "source": "バラエティステッカー",
+      "translation": "버라이어티 스티커",
+      "engine": "google-public-ja-ko+glossary",
+      "preparedSource": "バラエティ스티커"
     }
   }
 }
