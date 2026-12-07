@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-06T17:49:27+09:00",
+  "checkedAt": "2026-12-07T10:29:45+09:00",
   "lastSuccessAt": "2026-12-04T10:58:27+09:00",
   "status": "partial",
   "checked": 41,
@@ -27,7 +27,7 @@
   },
   "korea": {
     "status": "failed",
-    "checkedAt": "2026-12-06T17:50:22+09:00",
+    "checkedAt": "2026-12-07T10:30:40+09:00",
     "lastSuccessAt": "2026-11-06T10:04:35+09:00",
     "confirmed": 15,
     "unconfirmed": 26,
@@ -51,7 +51,8 @@
     "failedRequests": 1,
     "errors": [
       {
-        "code": "invalid_response"
+        "code": "http_429",
+        "httpStatus": 429
       }
     ]
   },
