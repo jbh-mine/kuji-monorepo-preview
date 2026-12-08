@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-07T18:46:23+09:00",
+  "checkedAt": "2026-12-08T15:33:27+09:00",
   "lastSuccessAt": "2026-12-04T10:58:27+09:00",
   "status": "partial",
   "checked": 41,
   "released": 24,
   "upcoming": 17,
   "added": 0,
-  "updated": 0,
+  "updated": 1,
   "failed": 2,
   "errors": [
     {
@@ -27,7 +27,7 @@
   },
   "korea": {
     "status": "failed",
-    "checkedAt": "2026-12-07T18:47:18+09:00",
+    "checkedAt": "2026-12-08T15:34:03+09:00",
     "lastSuccessAt": "2026-11-06T10:04:35+09:00",
     "confirmed": 15,
     "unconfirmed": 26,
@@ -47,12 +47,11 @@
     "language": "ko",
     "pending": 1,
     "requests": 1,
-    "cacheHits": 162,
+    "cacheHits": 161,
     "failedRequests": 1,
     "errors": [
       {
-        "code": "http_429",
-        "httpStatus": 429
+        "code": "invalid_response"
       }
     ]
   },
