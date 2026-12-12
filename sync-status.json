@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-11T18:52:50+09:00",
-  "lastSuccessAt": "2026-12-11T18:52:50+09:00",
+  "checkedAt": "2026-12-12T19:18:44+09:00",
+  "lastSuccessAt": "2026-12-12T19:18:44+09:00",
   "status": "partial",
   "checked": 41,
   "released": 24,
   "upcoming": 17,
   "added": 0,
-  "updated": 1,
+  "updated": 0,
   "failed": 1,
   "errors": [],
   "discovery": {
@@ -21,7 +21,7 @@
   },
   "korea": {
     "status": "failed",
-    "checkedAt": "2026-12-11T18:53:41+09:00",
+    "checkedAt": "2026-12-12T19:19:35+09:00",
     "lastSuccessAt": "2026-11-06T10:04:35+09:00",
     "confirmed": 15,
     "unconfirmed": 26,
