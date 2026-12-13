@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-13T17:11:30+09:00",
-  "lastSuccessAt": "2026-12-13T17:11:30+09:00",
+  "checkedAt": "2026-12-13T23:24:33+09:00",
+  "lastSuccessAt": "2026-12-13T23:24:33+09:00",
   "status": "partial",
   "checked": 41,
   "released": 24,
@@ -21,7 +21,7 @@
   },
   "korea": {
     "status": "failed",
-    "checkedAt": "2026-12-13T17:12:10+09:00",
+    "checkedAt": "2026-12-13T23:25:23+09:00",
     "lastSuccessAt": "2026-11-06T10:04:35+09:00",
     "confirmed": 15,
     "unconfirmed": 26,
