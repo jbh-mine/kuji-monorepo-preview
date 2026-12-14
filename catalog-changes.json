@@ -1,8 +1,23 @@
 {
   "version": 1,
   "startedAt": "2026-11-02T17:27:34+09:00",
-  "updatedAt": "2026-12-11T18:53:44+09:00",
+  "updatedAt": "2026-12-14T17:46:50+09:00",
   "events": [
+    {
+      "id": "21da2855373372aad2297943",
+      "transition": "21da2855373372aad2297943",
+      "at": "2026-12-14T17:46:50+09:00",
+      "code": "AUTO_ONEP108_6897054B82",
+      "type": "japan-date",
+      "titleKo": "제일복권 원피스 -엘바프편- GIANT BOOST!!!",
+      "titleJp": "一番くじ ONE PIECE -エルバフ編- GIANT BOOST!!!",
+      "franchiseKo": "원피스",
+      "summary": "일본 발매 일정이 변경됐습니다.",
+      "before": "2027년 04월 하순 발매 예정",
+      "after": "2027.04.24",
+      "sourceUrl": "https://1kuji.com/products/onep108",
+      "sequence": 38
+    },
     {
       "id": "b19541a381f2028a919b3a19",
       "transition": "b19541a381f2028a919b3a19",
