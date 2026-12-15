@@ -876,6 +876,12 @@
       "translation": "버라이어티 스티커",
       "engine": "google-public-ja-ko+glossary",
       "preparedSource": "バラエティ스티커"
+    },
+    "14600c4db1faf2e4b76033641d5e3a7d455b41820ac304d32389353a17f48b1c": {
+      "source": "レム すり抜けマグネット",
+      "translation": "렘 빠져나오는 자석",
+      "engine": "google-public-ja-ko+glossary",
+      "preparedSource": "렘 すり抜けマグネット"
     }
   }
 }

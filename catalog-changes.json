@@ -1,8 +1,23 @@
 {
   "version": 1,
   "startedAt": "2026-11-02T17:27:34+09:00",
-  "updatedAt": "2026-12-14T17:46:50+09:00",
+  "updatedAt": "2026-12-15T23:49:59+09:00",
   "events": [
+    {
+      "id": "5a1eb0acabb7fd70e9b34cee",
+      "transition": "bfb54c0163087d62300559ac",
+      "at": "2026-12-15T23:49:59+09:00",
+      "code": "DEATH_NOTE_2_2027",
+      "type": "details",
+      "titleKo": "제일복권 데스노트 2",
+      "titleJp": "一番くじ DEATH NOTE 2",
+      "franchiseKo": "데스노트 2",
+      "summary": "포스터·경품 이미지 또는 상품 설명이 갱신됐습니다.",
+      "before": "",
+      "after": "상품·경품 정보 갱신",
+      "sourceUrl": "https://1kuji.com/products/deathnote2",
+      "sequence": 39
+    },
     {
       "id": "21da2855373372aad2297943",
       "transition": "21da2855373372aad2297943",
