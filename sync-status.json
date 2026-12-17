@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-17T10:03:57+09:00",
+  "checkedAt": "2026-12-17T16:13:14+09:00",
   "lastSuccessAt": "2026-12-17T10:03:57+09:00",
   "status": "partial",
   "checked": 41,
@@ -7,8 +7,14 @@
   "upcoming": 17,
   "added": 0,
   "updated": 0,
-  "failed": 1,
-  "errors": [],
+  "failed": 2,
+  "errors": [
+    {
+      "sourceUrl": "https://1kuji.com/products/deathnote2",
+      "stage": "product",
+      "message": "AttributeError"
+    }
+  ],
   "discovery": {
     "checkedPages": 6,
     "found": 0,
@@ -21,7 +27,7 @@
   },
   "korea": {
     "status": "failed",
-    "checkedAt": "2026-12-17T10:04:34+09:00",
+    "checkedAt": "2026-12-17T16:14:07+09:00",
     "lastSuccessAt": "2026-11-06T10:04:35+09:00",
     "confirmed": 15,
     "unconfirmed": 26,
@@ -41,11 +47,12 @@
     "language": "ko",
     "pending": 1,
     "requests": 1,
-    "cacheHits": 175,
+    "cacheHits": 173,
     "failedRequests": 1,
     "errors": [
       {
-        "code": "invalid_response"
+        "code": "http_429",
+        "httpStatus": 429
       }
     ]
   },
