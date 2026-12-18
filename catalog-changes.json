@@ -1,8 +1,23 @@
 {
   "version": 1,
   "startedAt": "2026-11-02T17:27:34+09:00",
-  "updatedAt": "2026-12-18T10:04:50+09:00",
+  "updatedAt": "2026-12-18T15:32:22+09:00",
   "events": [
+    {
+      "id": "bc885e719cdfe3379f0285a1",
+      "transition": "bc885e719cdfe3379f0285a1",
+      "at": "2026-12-18T15:32:22+09:00",
+      "code": "AUTO_ONEP107_B72A2E32C2",
+      "type": "details",
+      "titleKo": "제일복권 원피스 메모리 오브 히로인즈 -로열 프린세스-",
+      "titleJp": "一番くじ ワンピース メモリーオブヒロインズ -Royal Princess-",
+      "franchiseKo": "원피스",
+      "summary": "포스터·경품 이미지 또는 상품 설명이 갱신됐습니다.",
+      "before": "",
+      "after": "상품·경품 정보 갱신",
+      "sourceUrl": "https://1kuji.com/products/onep107",
+      "sequence": 45
+    },
     {
       "id": "64729c0a72450feb39468846",
       "transition": "64729c0a72450feb39468846",

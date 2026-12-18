@@ -343,7 +343,7 @@
     "introducedRevision": 3,
     "franchiseCode": "HUNTER_HUNTER",
     "sampleAllocationMethod": "equal-80-demo",
-    "lastSyncedAt": "2026-12-18T10:04:01+09:00",
+    "lastSyncedAt": "2026-12-18T15:31:23+09:00",
     "retailersJp": "ファミリーマート、書店、ホビーショップ、一番くじ公式ショップなど",
     "releaseDateTextJp": "2026年08月29日(土)より順次発売予定",
     "translationGenerated": [],
@@ -355,7 +355,7 @@
     "koreaReleaseDatePrecision": "day",
     "koreaReleaseDateText": "이치방쿠지 공식 직영점 공지: 10월 23일(금) 판매 개시합니다!",
     "koreaReleaseSourceUrl": "https://x.com/ICHIBAN_KUJI_/status/2112810684815978608",
-    "koreaReleaseCheckedAt": "2026-12-18T10:04:49+09:00",
+    "koreaReleaseCheckedAt": "2026-12-18T15:32:19+09:00",
     "koreaReleaseSourceType": "official",
     "koreaReleaseSourceName": "이치방쿠지 공식 직영점",
     "koreaReleaseDateKind": "release"
@@ -683,7 +683,7 @@
     "introducedRevision": 3,
     "franchiseCode": "MY_HERO_ACADEMIA",
     "sampleAllocationMethod": "equal-80-demo",
-    "lastSyncedAt": "2026-12-18T10:04:01+09:00",
+    "lastSyncedAt": "2026-12-18T15:31:23+09:00",
     "retailersJp": "ファミリーマート、書店、ホビーショップ、一番くじ公式ショップ、一番くじONLINEなど",
     "releaseDateTextJp": "2026年09月12日(土)より順次発売予定",
     "translationGenerated": [],
@@ -695,7 +695,7 @@
     "koreaReleaseDatePrecision": "day",
     "koreaReleaseDateText": "이치방쿠지 공식 직영점 공지: 10월 24일(토) 판매 개시",
     "koreaReleaseSourceUrl": "https://x.com/ICHIBAN_KUJI_/status/2113235842068275240",
-    "koreaReleaseCheckedAt": "2026-12-18T10:04:49+09:00",
+    "koreaReleaseCheckedAt": "2026-12-18T15:32:19+09:00",
     "koreaReleaseSourceType": "official",
     "koreaReleaseSourceName": "이치방쿠지 공식 직영점",
     "koreaReleaseDateKind": "release"
@@ -958,7 +958,7 @@
     "introducedRevision": 2,
     "franchiseCode": "DEMON_SLAYER",
     "sampleAllocationMethod": "equal-80-demo",
-    "lastSyncedAt": "2026-12-18T10:04:01+09:00",
+    "lastSyncedAt": "2026-12-18T15:31:23+09:00",
     "ageJp": "15세 이상",
     "retailersJp": "一番くじONLINE、一番くじ公式ショップ",
     "releaseDateTextJp": "2026年07月30日(木)より順次発売予定",
@@ -970,7 +970,7 @@
     "koreaReleaseDatePrecision": "day",
     "koreaReleaseDateText": "이치방쿠지 공식 직영점 공지: 8월 16일(일) 판매 개시합니다!",
     "koreaReleaseSourceUrl": "https://x.com/ICHIBAN_KUJI_/status/2088192971800023306",
-    "koreaReleaseCheckedAt": "2026-12-18T10:04:49+09:00",
+    "koreaReleaseCheckedAt": "2026-12-18T15:32:19+09:00",
     "koreaReleaseSourceType": "official",
     "koreaReleaseSourceName": "이치방쿠지 공식 직영점",
     "koreaReleaseDateKind": "release"
@@ -1240,7 +1240,7 @@
     "introducedRevision": 2,
     "franchiseCode": "ATTACK_ON_TITAN",
     "sampleAllocationMethod": "equal-80-demo",
-    "lastSyncedAt": "2026-12-18T10:04:01+09:00",
+    "lastSyncedAt": "2026-12-18T15:31:23+09:00",
     "ageJp": "15세 이상",
     "retailersJp": "一番くじ公式ショップ、一番くじONLINEなど",
     "releaseDateTextJp": "2026年08月05日(水)より順次発売予定",
@@ -1252,7 +1252,7 @@
     "koreaReleaseDatePrecision": "day",
     "koreaReleaseDateText": "이치방쿠지 공식 직영점 공지: 8월 29일(토) 판매 개시합니다!",
     "koreaReleaseSourceUrl": "https://x.com/ICHIBAN_KUJI_/status/2093315436645630121",
-    "koreaReleaseCheckedAt": "2026-12-18T10:04:49+09:00",
+    "koreaReleaseCheckedAt": "2026-12-18T15:32:19+09:00",
     "koreaReleaseSourceType": "official",
     "koreaReleaseSourceName": "이치방쿠지 공식 직영점",
     "koreaReleaseDateKind": "release"
@@ -1546,7 +1546,7 @@
     "introducedRevision": 2,
     "franchiseCode": "CHAINSAW_MAN",
     "sampleAllocationMethod": "equal-80-demo",
-    "lastSyncedAt": "2026-12-18T10:04:01+09:00",
+    "lastSyncedAt": "2026-12-18T15:31:23+09:00",
     "ageJp": "15세 이상",
     "retailersJp": "ローソン、ミニストップ、デイリーヤマザキ、その他コンビニエンスストア、書店、ホビーショップ、一番くじ公式ショップ、一番くじONLINEなど",
     "releaseDateTextJp": "2026年09月18日(金)より順次発売予定",
@@ -1558,7 +1558,7 @@
     "koreaReleaseDatePrecision": "day",
     "koreaReleaseDateText": "이치방쿠지 공식 직영점 공지: 10월 16일(금) 판매 개시합니다!",
     "koreaReleaseSourceUrl": "https://x.com/ICHIBAN_KUJI_/status/2110215146450866591",
-    "koreaReleaseCheckedAt": "2026-12-18T10:04:49+09:00",
+    "koreaReleaseCheckedAt": "2026-12-18T15:32:19+09:00",
     "koreaReleaseSourceType": "official",
     "koreaReleaseSourceName": "이치방쿠지 공식 직영점",
     "koreaReleaseDateKind": "release"
@@ -1882,7 +1882,7 @@
     "introducedRevision": 1,
     "franchiseCode": "DRAGON_BALL",
     "sampleAllocationMethod": "equal-80-demo",
-    "lastSyncedAt": "2026-12-18T10:04:01+09:00",
+    "lastSyncedAt": "2026-12-18T15:31:23+09:00",
     "ageJp": "15세 이상",
     "retailersJp": "ローソン、ミニストップ、書店、ホビーショップ、一番くじ公式ショップ、一番くじONLINEなど",
     "releaseDateTextJp": "2026年08月22日(土)より順次発売予定",
@@ -1894,7 +1894,7 @@
     "koreaReleaseDatePrecision": "day",
     "koreaReleaseDateText": "이치방쿠지 공식 직영점 공지: 9월 24일(목) 판매 개시합니다!",
     "koreaReleaseSourceUrl": "https://x.com/ICHIBAN_KUJI_/status/2102270576467521960",
-    "koreaReleaseCheckedAt": "2026-12-18T10:04:49+09:00",
+    "koreaReleaseCheckedAt": "2026-12-18T15:32:19+09:00",
     "koreaReleaseSourceType": "official",
     "koreaReleaseSourceName": "이치방쿠지 공식 직영점",
     "koreaReleaseDateKind": "release"
@@ -2178,7 +2178,7 @@
     "introducedRevision": 1,
     "franchiseCode": "ONE_PIECE",
     "sampleAllocationMethod": "equal-80-demo",
-    "lastSyncedAt": "2026-12-18T10:04:01+09:00",
+    "lastSyncedAt": "2026-12-18T15:31:23+09:00",
     "retailersJp": "セブン‐イレブン店舗、イトーヨーカドー店舗、ゆめタウン店舗、麦わらストアなど",
     "releaseDateTextJp": "2026年08月08日(土)より発売予定",
     "translationGenerated": [],
@@ -2190,7 +2190,7 @@
     "koreaReleaseDatePrecision": "day",
     "koreaReleaseDateText": "이치방쿠지 공식 직영점 공지: 8월 29일(토) 판매 개시합니다!",
     "koreaReleaseSourceUrl": "https://x.com/ICHIBAN_KUJI_/status/2093282869938651424",
-    "koreaReleaseCheckedAt": "2026-12-18T10:04:49+09:00",
+    "koreaReleaseCheckedAt": "2026-12-18T15:32:19+09:00",
     "koreaReleaseSourceType": "official",
     "koreaReleaseSourceName": "이치방쿠지 공식 직영점",
     "koreaReleaseDateKind": "release"
@@ -2458,7 +2458,7 @@
     "introducedRevision": 1,
     "franchiseCode": "NARUTO",
     "sampleAllocationMethod": "equal-80-demo",
-    "lastSyncedAt": "2026-12-18T10:04:01+09:00",
+    "lastSyncedAt": "2026-12-18T15:31:23+09:00",
     "retailersJp": "セブン‐イレブン店舗、イトーヨーカドー店舗、ゆめタウン店舗など",
     "releaseDateTextJp": "2026年06月26日(金)より発売予定",
     "translationGenerated": [],
@@ -2787,7 +2787,7 @@
     "introducedRevision": 1,
     "franchiseCode": "JUJUTSU_KAISEN",
     "sampleAllocationMethod": "equal-80-demo",
-    "lastSyncedAt": "2026-12-18T10:04:01+09:00",
+    "lastSyncedAt": "2026-12-18T15:31:23+09:00",
     "ageJp": "15세 이상",
     "retailersJp": "ファミリーマート、ミニストップ、書店、ホビーショップ、一番くじ公式ショップ、一番くじONLINEなど",
     "releaseDateTextJp": "2026年09月26日(土)より順次発売予定",
@@ -2799,7 +2799,7 @@
     "koreaReleaseDatePrecision": "day",
     "koreaReleaseDateText": "이치방쿠지 공식 직영점 공지: 10월 21일(수) 판매 개시합니다!",
     "koreaReleaseSourceUrl": "https://x.com/ICHIBAN_KUJI_/status/2112464678421184910",
-    "koreaReleaseCheckedAt": "2026-12-18T10:04:49+09:00",
+    "koreaReleaseCheckedAt": "2026-12-18T15:32:19+09:00",
     "koreaReleaseSourceType": "official",
     "koreaReleaseSourceName": "이치방쿠지 공식 직영점",
     "koreaReleaseDateKind": "release"
@@ -3086,7 +3086,7 @@
     "introducedRevision": 3,
     "franchiseCode": "DEATH_NOTE",
     "sampleAllocationMethod": "equal-80-demo",
-    "lastSyncedAt": "2026-12-18T10:04:01+09:00",
+    "lastSyncedAt": "2026-12-18T15:31:23+09:00",
     "ageJp": "15세 이상",
     "retailersJp": "ミニストップ、デイリーヤマザキ、その他コンビニエンスストア、書店、ホビーショップ、一番くじ公式ショップ、一番くじONLINEなど",
     "releaseDateTextJp": "2025年11月29日(土)より順次発売予定",
@@ -3386,7 +3386,7 @@
     "introducedRevision": 3,
     "franchiseCode": "BLEACH",
     "sampleAllocationMethod": "equal-80-demo",
-    "lastSyncedAt": "2026-12-18T10:04:01+09:00",
+    "lastSyncedAt": "2026-12-18T15:31:23+09:00",
     "retailersJp": "セブン‐イレブン店舗、イトーヨーカドー店舗、ゆめタウン店舗など",
     "releaseDateTextJp": "2026年09月19日(土)より発売予定",
     "translationGenerated": [],
@@ -3398,7 +3398,7 @@
     "koreaReleaseDatePrecision": "day",
     "koreaReleaseDateText": "이치방쿠지 공식 직영점 공지: 10월 16일(금) 판매 개시합니다!",
     "koreaReleaseSourceUrl": "https://x.com/ICHIBAN_KUJI_/status/2110214375973994582",
-    "koreaReleaseCheckedAt": "2026-12-18T10:04:49+09:00",
+    "koreaReleaseCheckedAt": "2026-12-18T15:32:19+09:00",
     "koreaReleaseSourceType": "official",
     "koreaReleaseSourceName": "이치방쿠지 공식 직영점",
     "koreaReleaseDateKind": "release"
@@ -3706,7 +3706,7 @@
     "introducedRevision": 3,
     "franchiseCode": "HAIKYU",
     "sampleAllocationMethod": "equal-80-demo",
-    "lastSyncedAt": "2026-12-18T10:04:01+09:00",
+    "lastSyncedAt": "2026-12-18T15:31:23+09:00",
     "ageJp": "15세 이상",
     "retailersJp": "ローソン、一番くじ公式ショップ、一番くじONLINEなど",
     "releaseDateTextJp": "2026年08月15日(土)より順次発売予定",
@@ -3718,7 +3718,7 @@
     "koreaReleaseDatePrecision": "day",
     "koreaReleaseDateText": "이치방쿠지 공식 직영점 공지: 9월 24일(목) 판매 개시합니다!",
     "koreaReleaseSourceUrl": "https://x.com/ICHIBAN_KUJI_/status/2102267037133472090",
-    "koreaReleaseCheckedAt": "2026-12-18T10:04:49+09:00",
+    "koreaReleaseCheckedAt": "2026-12-18T15:32:19+09:00",
     "koreaReleaseSourceType": "official",
     "koreaReleaseSourceName": "이치방쿠지 공식 직영점",
     "koreaReleaseDateKind": "release"
@@ -4070,7 +4070,7 @@
     "introducedRevision": 3,
     "franchiseCode": "DRAGON_BALL",
     "sampleAllocationMethod": "equal-80-demo",
-    "lastSyncedAt": "2026-12-18T10:04:01+09:00",
+    "lastSyncedAt": "2026-12-18T15:31:23+09:00",
     "retailersJp": "セブン‐イレブン店舗、イトーヨーカドー店舗、ゆめタウン店舗、DRAGON BALL STORE TOKYOなど",
     "releaseDateTextJp": "2026年10月17日(土)より発売予定",
     "translationGenerated": [],
@@ -4082,7 +4082,7 @@
     "koreaReleaseDatePrecision": "day",
     "koreaReleaseDateText": "더쿠하우스 국전점 공지: 판매 개시: 📅 29일(목) ⏰ [오후 2시부터]",
     "koreaReleaseSourceUrl": "https://www.instagram.com/p/DfBxN92ksf7/",
-    "koreaReleaseCheckedAt": "2026-12-18T10:04:49+09:00",
+    "koreaReleaseCheckedAt": "2026-12-18T15:32:19+09:00",
     "koreaReleaseSourceType": "retailer",
     "koreaReleaseSourceName": "더쿠하우스 국전점",
     "koreaReleaseDateKind": "release"
@@ -4405,7 +4405,7 @@
     "introducedRevision": 3,
     "franchiseCode": "ATTACK_ON_TITAN",
     "sampleAllocationMethod": "equal-80-demo",
-    "lastSyncedAt": "2026-12-18T10:04:01+09:00",
+    "lastSyncedAt": "2026-12-18T15:31:23+09:00",
     "retailersJp": "ローソン、一番くじ公式ショップ、一番くじONLINEなど",
     "releaseDateTextJp": "2026年10月24日(土)より順次発売予定",
     "translationGenerated": [],
@@ -4417,7 +4417,7 @@
     "koreaReleaseDatePrecision": "day",
     "koreaReleaseDateText": "이치방쿠지 공식 직영점 공지: 10월 30일(금) 판매 개시합니다!",
     "koreaReleaseSourceUrl": "https://x.com/ICHIBAN_KUJI_/status/2115728363193340045",
-    "koreaReleaseCheckedAt": "2026-12-18T10:04:49+09:00",
+    "koreaReleaseCheckedAt": "2026-12-18T15:32:19+09:00",
     "koreaReleaseSourceType": "official",
     "koreaReleaseSourceName": "이치방쿠지 공식 직영점",
     "koreaReleaseDateKind": "release"
@@ -4690,7 +4690,7 @@
     "introducedRevision": 3,
     "franchiseCode": "NARUTO",
     "sampleAllocationMethod": "equal-80-demo",
-    "lastSyncedAt": "2026-12-18T10:04:01+09:00",
+    "lastSyncedAt": "2026-12-18T15:31:23+09:00",
     "retailersJp": "一番くじONLINE、一番くじ公式ショップ",
     "releaseDateTextJp": "2026年10月26日(月)より順次発売予定",
     "translationGenerated": [],
@@ -5016,7 +5016,7 @@
     "introducedRevision": 3,
     "franchiseCode": "ONE_PIECE",
     "sampleAllocationMethod": "equal-80-demo",
-    "lastSyncedAt": "2026-12-18T10:04:01+09:00",
+    "lastSyncedAt": "2026-12-18T15:31:23+09:00",
     "retailersJp": "一番くじONLINE、一番くじ公式ショップ、麦わらストアなど",
     "releaseDateTextJp": "2026年10月29日(木)より順次発売予定",
     "translationGenerated": [],
@@ -5028,7 +5028,7 @@
     "koreaReleaseDatePrecision": "day",
     "koreaReleaseDateText": "이치방쿠지 공식 직영점 공지: 11월 30일(월) 오픈",
     "koreaReleaseSourceUrl": "https://x.com/ICHIBAN_KUJI_/status/2126971716589199867",
-    "koreaReleaseCheckedAt": "2026-12-18T10:04:49+09:00",
+    "koreaReleaseCheckedAt": "2026-12-18T15:32:19+09:00",
     "koreaReleaseSourceType": "official",
     "koreaReleaseSourceName": "이치방쿠지 공식 직영점",
     "koreaReleaseDateKind": "release"
@@ -5293,7 +5293,7 @@
     "age": "",
     "copyright": "©吾峠呼世晴/集英社・アニプレックス・ufotable",
     "checkedAt": "2026-12-18",
-    "lastSyncedAt": "2026-12-18T10:04:01+09:00",
+    "lastSyncedAt": "2026-12-18T15:31:23+09:00",
     "prizes": [
       {
         "letter": "A",
@@ -5561,7 +5561,7 @@
     "age": "",
     "copyright": "©芥見下々/集英社・呪術廻戦製作委員会",
     "checkedAt": "2026-12-18",
-    "lastSyncedAt": "2026-12-18T10:04:01+09:00",
+    "lastSyncedAt": "2026-12-18T15:31:23+09:00",
     "prizes": [],
     "gallery": [],
     "introducedRevision": 4,
@@ -5614,7 +5614,7 @@
     "age": "",
     "copyright": "©P1998-2027 ©V・N・M",
     "checkedAt": "2026-12-18",
-    "lastSyncedAt": "2026-12-18T10:04:01+09:00",
+    "lastSyncedAt": "2026-12-18T15:31:23+09:00",
     "prizes": [],
     "gallery": [
       {
@@ -5684,7 +5684,7 @@
     "age": "",
     "copyright": "©尾田栄一郎/集英社・フジテレビ・東映アニメーション ©尾田栄一郎/集英社・「THE ONE PIECE」製作委員会",
     "checkedAt": "2026-12-18",
-    "lastSyncedAt": "2026-12-18T10:04:01+09:00",
+    "lastSyncedAt": "2026-12-18T15:31:23+09:00",
     "prizes": [
       {
         "letter": "A",
@@ -6000,7 +6000,7 @@
     "age": "",
     "copyright": "©P1998-2026 ©V・N・M",
     "checkedAt": "2026-12-18",
-    "lastSyncedAt": "2026-12-18T10:04:01+09:00",
+    "lastSyncedAt": "2026-12-18T15:31:23+09:00",
     "prizes": [
       {
         "letter": "A",
@@ -6362,7 +6362,7 @@
     "age": "",
     "copyright": "©バード・スタジオ/集英社・東映アニメーション",
     "checkedAt": "2026-12-18",
-    "lastSyncedAt": "2026-12-18T10:04:01+09:00",
+    "lastSyncedAt": "2026-12-18T15:31:23+09:00",
     "prizes": [
       {
         "letter": "A",
@@ -6697,7 +6697,7 @@
     "age": "",
     "copyright": "©堀越耕平/集英社・僕のヒーローアカデミア製作委員会",
     "checkedAt": "2026-12-18",
-    "lastSyncedAt": "2026-12-18T10:04:01+09:00",
+    "lastSyncedAt": "2026-12-18T15:31:23+09:00",
     "prizes": [
       {
         "letter": "A",
@@ -7030,7 +7030,7 @@
     "age": "",
     "copyright": "©尾田栄一郎/集英社・フジテレビ・東映アニメーション",
     "checkedAt": "2026-12-18",
-    "lastSyncedAt": "2026-12-18T10:04:01+09:00",
+    "lastSyncedAt": "2026-12-18T15:31:23+09:00",
     "prizes": [
       {
         "letter": "A",
@@ -7312,7 +7312,7 @@
     "age": "",
     "copyright": "©バード・スタジオ/集英社・東映アニメーション",
     "checkedAt": "2026-12-18",
-    "lastSyncedAt": "2026-12-18T10:04:01+09:00",
+    "lastSyncedAt": "2026-12-18T15:31:23+09:00",
     "prizes": [
       {
         "letter": "A",
@@ -7644,9 +7644,9 @@
     "onlineSourceUrl": "",
     "retailers": "제일복권 온라인、제일복권 공식 매장、무기와라 스토어등",
     "age": "",
-    "copyright": "©尾田栄一郎/集英社・フジテレビ・東映アニメーション ©尾田栄一郎/集英社・「THE ONE PIECE」製作委員会",
+    "copyright": "©尾田栄一郎/集英社・フジテレビ・東映アニメーション",
     "checkedAt": "2026-12-18",
-    "lastSyncedAt": "2026-12-18T10:04:01+09:00",
+    "lastSyncedAt": "2026-12-18T15:31:23+09:00",
     "prizes": [
       {
         "letter": "A",
@@ -7659,7 +7659,7 @@
         "selection": "single",
         "imageUrl": "https://assets.1kuji.com/uploads/product_item/image/107345/dfd9c3a1-f350-4d05-ae24-2ac651f3271a.webp",
         "imagePath": "/series/official/auto-onep107-b72a2e32c2/a-18871708923d7685.webp",
-        "sampleCount": 20,
+        "sampleCount": 10,
         "gallery": [],
         "sizeJp": "約20cm",
         "translationGenerated": [
@@ -7678,7 +7678,7 @@
         "selection": "single",
         "imageUrl": "https://assets.1kuji.com/uploads/product_item/image/107346/a71b5098-5f62-420a-9132-05ac7b6bdf16.webp",
         "imagePath": "/series/official/auto-onep107-b72a2e32c2/b-ae0ef1d45756616e.webp",
-        "sampleCount": 20,
+        "sampleCount": 10,
         "gallery": [],
         "sizeJp": "約21cm",
         "translationGenerated": [
@@ -7697,7 +7697,7 @@
         "selection": "single",
         "imageUrl": "https://assets.1kuji.com/uploads/product_item/image/107347/645caecd-78d3-4dc5-a1ac-07ce3118ab8d.webp",
         "imagePath": "/series/official/auto-onep107-b72a2e32c2/c-0d6552a9d0bbb51c.webp",
-        "sampleCount": 20,
+        "sampleCount": 10,
         "gallery": [],
         "sizeJp": "約21cm",
         "translationGenerated": [
@@ -7716,9 +7716,112 @@
         "selection": "single",
         "imageUrl": "https://assets.1kuji.com/uploads/product_item/image/107348/330a560c-237a-4bda-9c2d-4c8d90e54209.webp",
         "imagePath": "/series/official/auto-onep107-b72a2e32c2/d-518c3fbcccd4094d.webp",
-        "sampleCount": 20,
+        "sampleCount": 10,
         "gallery": [],
         "sizeJp": "約10cm",
+        "translationGenerated": [
+          "description",
+          "name"
+        ]
+      },
+      {
+        "letter": "E",
+        "name": "メロメロ甘風マグカップ",
+        "nameKo": "멜로멜로 달콤한 마그컵",
+        "description": "멜로멜로 달콤한 마그컵 · 총 1종 · 약 9cm. 공식 공개 사양입니다.",
+        "size": "약 9cm",
+        "sizeJp": "約9cm",
+        "variants": "총 1종",
+        "variantCount": 1,
+        "selection": "single",
+        "imageUrl": "https://assets.1kuji.com/uploads/product_item/image/107811/acad9a5b-12bb-4452-8745-143572694576.webp",
+        "imagePath": "/series/official/auto-onep107-b72a2e32c2/e-0edfd79d687c70ca.webp",
+        "sampleCount": 10,
+        "gallery": [],
+        "translationGenerated": [
+          "description",
+          "name"
+        ]
+      },
+      {
+        "letter": "F",
+        "name": "タオルアソート",
+        "nameKo": "타월 아소트",
+        "description": "타월 아소트 · 총 10종 · 디자인 선택 가능 · 약 23cm. 공식 공개 사양입니다.",
+        "size": "약 23cm",
+        "sizeJp": "約23cm",
+        "variants": "총 10종 · 디자인 선택 가능",
+        "variantCount": 10,
+        "selection": "choose",
+        "imageUrl": "https://assets.1kuji.com/uploads/product_item/image/107812/395e8b52-17f7-4d6d-8f2d-d50a9b8bbec7.webp",
+        "imagePath": "/series/official/auto-onep107-b72a2e32c2/f-ac13d016f44f432b.webp",
+        "sampleCount": 10,
+        "gallery": [
+          {
+            "imageUrl": "https://assets.1kuji.com/uploads/product_item_sub_image/content/13130/8c5b55f8-2906-48c4-8d3c-2ebac4131a70.webp",
+            "imagePath": "/series/official/auto-onep107-b72a2e32c2/f-detail-1-f7ee667bc846327c.webp"
+          },
+          {
+            "imageUrl": "https://assets.1kuji.com/uploads/product_item_sub_image/content/13131/74c108c0-fe43-43ec-a6f5-e484b1278f76.webp",
+            "imagePath": "/series/official/auto-onep107-b72a2e32c2/f-detail-2-3103eeac8ad99f3a.webp"
+          }
+        ],
+        "translationGenerated": [
+          "description",
+          "name"
+        ]
+      },
+      {
+        "letter": "G",
+        "name": "ロイヤルコインマグネット",
+        "nameKo": "로얄 동전 자석",
+        "description": "로얄 동전 자석 · 총 10종 · 무작위 디자인 · 약 5cm. 공식 공개 사양입니다.",
+        "size": "약 5cm",
+        "sizeJp": "約5cm",
+        "variants": "총 10종 · 무작위 디자인",
+        "variantCount": 10,
+        "selection": "blind",
+        "imageUrl": "https://assets.1kuji.com/uploads/product_item/image/107813/8cda0033-8015-405d-b608-888ce2e83b5d.webp",
+        "imagePath": "/series/official/auto-onep107-b72a2e32c2/g-6bd0d93a5d16383a.webp",
+        "sampleCount": 10,
+        "gallery": [
+          {
+            "imageUrl": "https://assets.1kuji.com/uploads/product_item_sub_image/content/13140/25c5444c-b9dc-490f-9470-d16c2142ecc6.webp",
+            "imagePath": "/series/official/auto-onep107-b72a2e32c2/g-detail-1-666f74ab92d75606.webp"
+          },
+          {
+            "imageUrl": "https://assets.1kuji.com/uploads/product_item_sub_image/content/13141/a6ab0e0a-fad3-42ba-aa19-51a2e550240e.webp",
+            "imagePath": "/series/official/auto-onep107-b72a2e32c2/g-detail-2-a6eb39a93bca18b4.webp"
+          }
+        ],
+        "translationGenerated": [
+          "description",
+          "name"
+        ]
+      },
+      {
+        "letter": "H",
+        "name": "二連キーホルダー",
+        "nameKo": "이중 열쇠 고리",
+        "description": "이중 열쇠 고리 · 총 10종 · 디자인 선택 가능 · 약 5~7cm. 공식 공개 사양입니다.",
+        "size": "약 5~7cm",
+        "sizeJp": "約5~7cm",
+        "variants": "총 10종 · 디자인 선택 가능",
+        "variantCount": 10,
+        "selection": "choose",
+        "imageUrl": "https://assets.1kuji.com/uploads/product_item/image/107814/aa1f985e-aa0c-448a-83ea-1fbe24f331ea.webp",
+        "imagePath": "/series/official/auto-onep107-b72a2e32c2/h-afa2bd3d43457237.webp",
+        "sampleCount": 10,
+        "gallery": [
+          {
+            "imageUrl": "https://assets.1kuji.com/uploads/product_item_sub_image/content/13150/d875297d-f117-4c20-ad95-cfab118325fa.webp",
+            "imagePath": "/series/official/auto-onep107-b72a2e32c2/h-detail-1-f73c72754cfebd54.webp"
+          },
+          {
+            "imageUrl": "https://assets.1kuji.com/uploads/product_item_sub_image/content/13151/c81b8643-75f5-4064-9836-5d11b89d36eb.webp",
+            "imagePath": "/series/official/auto-onep107-b72a2e32c2/h-detail-2-e4f283b43587f8be.webp"
+          }
+        ],
         "translationGenerated": [
           "description",
           "name"
@@ -7795,7 +7898,7 @@
     "age": "",
     "copyright": "©バード・スタジオ/集英社・東映アニメーション",
     "checkedAt": "2026-12-18",
-    "lastSyncedAt": "2026-12-18T10:04:01+09:00",
+    "lastSyncedAt": "2026-12-18T15:31:23+09:00",
     "prizes": [
       {
         "letter": "A",
@@ -8139,7 +8242,7 @@
     "age": "",
     "copyright": "©堀越耕平/集英社・僕のヒーローアカデミア製作委員会",
     "checkedAt": "2026-12-18",
-    "lastSyncedAt": "2026-12-18T10:04:01+09:00",
+    "lastSyncedAt": "2026-12-18T15:31:23+09:00",
     "prizes": [
       {
         "letter": "A",
@@ -8425,7 +8528,7 @@
     "ageJp": "",
     "copyright": "C真島ヒロ/講談社",
     "checkedAt": "2026-12-18",
-    "lastSyncedAt": "2026-12-18T10:04:01+09:00",
+    "lastSyncedAt": "2026-12-18T15:31:23+09:00",
     "prizes": [
       {
         "letter": "A",
@@ -8656,7 +8759,7 @@
     "koreaReleaseDatePrecision": "day",
     "koreaReleaseDateText": "이치방쿠지 공식 직영점 공지: 11월 18일(수) 오픈",
     "koreaReleaseSourceUrl": "https://x.com/ICHIBAN_KUJI_/status/2122620052235251844",
-    "koreaReleaseCheckedAt": "2026-12-18T10:04:49+09:00",
+    "koreaReleaseCheckedAt": "2026-12-18T15:32:19+09:00",
     "koreaReleaseSourceType": "official",
     "koreaReleaseSourceName": "이치방쿠지 공식 직영점",
     "koreaReleaseDateKind": "release"
@@ -8694,7 +8797,7 @@
     "ageJp": "",
     "copyright": "©荒木飛呂彦&LUCKY LAND COMMUNICATIONS/集英社・ジョジョの奇妙な冒険THE ANIMATION PROJECT",
     "checkedAt": "2026-12-18",
-    "lastSyncedAt": "2026-12-18T10:04:01+09:00",
+    "lastSyncedAt": "2026-12-18T15:31:23+09:00",
     "prizes": [
       {
         "letter": "A",
@@ -9067,7 +9170,7 @@
     "ageJp": "",
     "copyright": "©2026 劇場版「薬屋のひとりごと」製作委員会 ©日向夏・イマジカインフォス",
     "checkedAt": "2026-12-18",
-    "lastSyncedAt": "2026-12-18T10:04:01+09:00",
+    "lastSyncedAt": "2026-12-18T15:31:23+09:00",
     "prizes": [
       {
         "letter": "A",
@@ -9392,7 +9495,7 @@
     "ageJp": "",
     "copyright": "©khara",
     "checkedAt": "2026-12-18",
-    "lastSyncedAt": "2026-12-18T10:04:01+09:00",
+    "lastSyncedAt": "2026-12-18T15:31:23+09:00",
     "prizes": [
       {
         "letter": "A",
@@ -9688,7 +9791,7 @@
     "ageJp": "",
     "copyright": "©古舘春一/集英社・「ハイキュー!!」製作委員会",
     "checkedAt": "2026-12-18",
-    "lastSyncedAt": "2026-12-18T10:04:01+09:00",
+    "lastSyncedAt": "2026-12-18T15:31:23+09:00",
     "prizes": [],
     "gallery": [],
     "introducedRevision": 4,
@@ -9748,7 +9851,7 @@
     "ageJp": "",
     "copyright": "©岸本斉史 スコット/集英社・テレビ東京・ぴえろ",
     "checkedAt": "2026-12-18",
-    "lastSyncedAt": "2026-12-18T10:04:01+09:00",
+    "lastSyncedAt": "2026-12-18T15:31:23+09:00",
     "prizes": [
       {
         "letter": "A",
@@ -9916,7 +10019,7 @@
     "ageJp": "",
     "copyright": "©P1998-2027 ©V・N・M",
     "checkedAt": "2026-12-18",
-    "lastSyncedAt": "2026-12-18T10:04:01+09:00",
+    "lastSyncedAt": "2026-12-18T15:31:23+09:00",
     "prizes": [
       {
         "letter": "A",
@@ -10109,7 +10212,7 @@
     "ageJp": "",
     "copyright": "©バード・スタジオ/集英社・東映アニメーション",
     "checkedAt": "2026-12-18",
-    "lastSyncedAt": "2026-12-18T10:04:01+09:00",
+    "lastSyncedAt": "2026-12-18T15:31:23+09:00",
     "prizes": [
       {
         "letter": "A",
@@ -10267,7 +10370,7 @@
     "ageJp": "",
     "copyright": "©荒木飛呂彦&LUCKY LAND COMMUNICATIONS/集英社・ジョジョの奇妙な冒険THE ANIMATION PROJECT",
     "checkedAt": "2026-12-18",
-    "lastSyncedAt": "2026-12-18T10:04:01+09:00",
+    "lastSyncedAt": "2026-12-18T15:31:23+09:00",
     "prizes": [
       {
         "letter": "A",
@@ -10703,7 +10806,7 @@
     "ageJp": "",
     "copyright": "©尾田栄一郎/集英社・フジテレビ・東映アニメーション",
     "checkedAt": "2026-12-18",
-    "lastSyncedAt": "2026-12-18T10:04:01+09:00",
+    "lastSyncedAt": "2026-12-18T15:31:23+09:00",
     "prizes": [
       {
         "letter": "A",
@@ -10871,7 +10974,7 @@
     "ageJp": "",
     "copyright": "©尾田栄一郎/集英社・「THE ONE PIECE」製作委員会",
     "checkedAt": "2026-12-18",
-    "lastSyncedAt": "2026-12-18T10:04:01+09:00",
+    "lastSyncedAt": "2026-12-18T15:31:23+09:00",
     "prizes": [],
     "gallery": [],
     "introducedRevision": 4,
@@ -10924,7 +11027,7 @@
     "ageJp": "",
     "copyright": "©岸本斉史 スコット/集英社・テレビ東京・ぴえろ",
     "checkedAt": "2026-12-18",
-    "lastSyncedAt": "2026-12-18T10:04:01+09:00",
+    "lastSyncedAt": "2026-12-18T15:31:23+09:00",
     "prizes": [
       {
         "letter": "A",
