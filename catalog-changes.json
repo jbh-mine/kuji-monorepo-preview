@@ -1,8 +1,38 @@
 {
   "version": 1,
   "startedAt": "2026-11-02T17:27:34+09:00",
-  "updatedAt": "2026-12-16T18:01:04+09:00",
+  "updatedAt": "2026-12-18T10:04:50+09:00",
   "events": [
+    {
+      "id": "64729c0a72450feb39468846",
+      "transition": "64729c0a72450feb39468846",
+      "at": "2026-12-18T10:04:50+09:00",
+      "code": "AUTO_ONEP106_9838A2EE1C",
+      "type": "details",
+      "titleKo": "제일복권 원피스 임팩트 로그",
+      "titleJp": "一番くじ ワンピース IMPACT LOG",
+      "franchiseKo": "원피스",
+      "summary": "포스터·경품 이미지 또는 상품 설명이 갱신됐습니다.",
+      "before": "",
+      "after": "상품·경품 정보 갱신",
+      "sourceUrl": "https://1kuji.com/products/onep106",
+      "sequence": 44
+    },
+    {
+      "id": "e97b36b30ee87ca7037744f4",
+      "transition": "e97b36b30ee87ca7037744f4",
+      "at": "2026-12-18T10:04:50+09:00",
+      "code": "AUTO_MYHERO49_D5AD0377D3",
+      "type": "details",
+      "titleKo": "제일복권 나의 히어로 아카데미아 -포효하라, 체육대회-",
+      "titleJp": "一番くじ 僕のヒーローアカデミア -うなれ体育祭-",
+      "franchiseKo": "나의 히어로 아카데미아",
+      "summary": "포스터·경품 이미지 또는 상품 설명이 갱신됐습니다.",
+      "before": "",
+      "after": "상품·경품 정보 갱신",
+      "sourceUrl": "https://1kuji.com/products/myhero49",
+      "sequence": 43
+    },
     {
       "id": "cd93fe4c754d904c7f3e3377",
       "transition": "f656edeb067c57235f449e84",
