@@ -1044,6 +1044,66 @@
       "translation": "이중 열쇠 고리",
       "engine": "google-public-ja-ko+glossary",
       "preparedSource": "二連キーホルダー"
+    },
+    "c1278e2ea18f2cce0563e33e4789a8106acab23f7cc3b2b16257455c24bd3c23": {
+      "source": "日向翔陽・影山飛雄 ASSEMBLEフィギュア",
+      "translation": "히나타 쇼요 · 카게야마 히오 ASSEMBLE 피규어",
+      "engine": "google-public-ja-ko+glossary",
+      "preparedSource": "日向翔陽・影山飛雄 ASSEMBLE피규어"
+    },
+    "59d61b846815d2d8ef6f5e4ce2056c84ba57e4af3282d0d963199fa958481d67": {
+      "source": "月島 蛍・山口 忠 ASSEMBLEフィギュア",
+      "translation": "츠키시마 호타루・야마구치 타다 ASSEMBLE 피규어",
+      "engine": "google-public-ja-ko+glossary",
+      "preparedSource": "月島 蛍・山口 忠 ASSEMBLE피규어"
+    },
+    "f9cd0650003123014d63765b3fb0261e4feea6aa396c7f65b6d707ed78dc97a1": {
+      "source": "澤村大地・菅原孝支・東峰 旭 ASSEMBLEフィギュア",
+      "translation": "사와무라 다이치, 스가와라 타카시, 히가시미네 아사히 ASSEMBLE 피규어",
+      "engine": "google-public-ja-ko+glossary",
+      "preparedSource": "澤村大地・菅原孝支・東峰 旭 ASSEMBLE피규어"
+    },
+    "aada745b43a768ab180efbbf61dcae0d09c5b2004cca5e9fb4832c955bb87757": {
+      "source": "西谷 夕・田中龍之介 ASSEMBLEフィギュア",
+      "translation": "니시타니 저녁 · 다나카 류노스케 ASSEMBLE 피규어",
+      "engine": "google-public-ja-ko+glossary",
+      "preparedSource": "西谷 夕・田中龍之介 ASSEMBLE피규어"
+    },
+    "afcf35f0d88ae181dc0954f6e2b7506c2792cc35627ea419aa8dd0b06d2af26a": {
+      "source": "及川 徹・岩泉 一 ASSEMBLEフィギュア",
+      "translation": "오이카와 토루 · 이와 센 이치 ASSEMBLE 피규어",
+      "engine": "google-public-ja-ko+glossary",
+      "preparedSource": "及川 徹・岩泉 一 ASSEMBLE피규어"
+    },
+    "b12739ebbfff7455fca2f770d74152c5e096abbcbfeb375d990e54cff4b43440": {
+      "source": "金田一勇太郎・国見 英 ASSEMBLEフィギュア",
+      "translation": "가네다 이치하타로·쿠니미 에이스 ASSEMBLE 피규어",
+      "engine": "google-public-ja-ko+glossary",
+      "preparedSource": "金田一勇太郎・国見 英 ASSEMBLE피규어"
+    },
+    "dce5b2305474ab2b161fa7866dc4c6b14bd309496f9be5a42c42eac1740e1b88": {
+      "source": "青根高伸・二口堅治 ASSEMBLEフィギュア",
+      "translation": "아오네 고신 · 니구치 켄지 ASSEMBLE 피규어",
+      "engine": "google-public-ja-ko+glossary",
+      "preparedSource": "青根高伸・二口堅治 ASSEMBLE피규어"
+    },
+    "89903f72b331e31871fd85c359eb90a1630581cb14e306ddc58827f6f50a1eda": {
+      "source": "牛島若利・天童 覚 ASSEMBLEフィギュア",
+      "translation": "우시지마 와카리・텐도 각 ASSEMBLE 피규어",
+      "engine": "google-public-ja-ko+glossary",
+      "preparedSource": "牛島若利・天童 覚 ASSEMBLE피규어"
+    },
+    "3a108bc9187643ec35dd686bed1dbeb3b0f09ff92397384eec276d8ebc47cd49": {
+      "source": "ハイキュー!! THE GIGANT NAME～宮城県代表決定戦編～",
+      "translation": "하이큐!! THE GIGANT NAME~미야기현 대표 결정전편~",
+      "engine": "google-public-ja-ko+glossary",
+      "preparedSource": "하이큐!! THE GIGANT NAME～宮城県代表決定戦編～"
+    },
+    "b2d29f90f85d557eae5e04c9ac0cc56acd8cdffa9fa9156f82eb08a41e6e64b8": {
+      "source": "ハイキュー!! THE GIGANT NAME~宮城県代表決定戦編~",
+      "translation": "하이큐!! THE GIGANT NAME~미야기현 대표 결정전편~",
+      "engine": "google-public-ja-ko+glossary",
+      "preparedSource": "하이큐!! THE GIGANT NAME~宮城県代表決定戦編~"
     }
   }
 }

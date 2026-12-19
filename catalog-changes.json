@@ -1,8 +1,23 @@
 {
   "version": 1,
   "startedAt": "2026-11-02T17:27:34+09:00",
-  "updatedAt": "2026-12-18T15:32:22+09:00",
+  "updatedAt": "2026-12-19T10:05:05+09:00",
   "events": [
+    {
+      "id": "7a26211add50d67e466ee5d8",
+      "transition": "7a26211add50d67e466ee5d8",
+      "at": "2026-12-19T10:05:05+09:00",
+      "code": "AUTO_HAIKYU33_2A1E84C19C",
+      "type": "details",
+      "titleKo": "제일복권 하이큐!! 어셈블 컬렉션 ～미야기현 대표 결정전편～",
+      "titleJp": "一番くじ ハイキュー!! ASSEMBLE COLLECTION ～宮城県代表決定戦編～",
+      "franchiseKo": "하이큐!!",
+      "summary": "전체 경품 구성과 상세 정보가 공개됐습니다.",
+      "before": "",
+      "after": "전체 경품 공개",
+      "sourceUrl": "https://1kuji.com/products/haikyu33",
+      "sequence": 46
+    },
     {
       "id": "bc885e719cdfe3379f0285a1",
       "transition": "bc885e719cdfe3379f0285a1",
