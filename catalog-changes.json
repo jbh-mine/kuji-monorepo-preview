@@ -1,8 +1,23 @@
 {
   "version": 1,
   "startedAt": "2026-11-02T17:27:34+09:00",
-  "updatedAt": "2026-12-19T10:05:05+09:00",
+  "updatedAt": "2026-12-21T10:04:29+09:00",
   "events": [
+    {
+      "id": "b93ae6069dc50b7b6182e824",
+      "transition": "b93ae6069dc50b7b6182e824",
+      "at": "2026-12-21T10:04:29+09:00",
+      "code": "AUTO_KIMETSU31_9D73201302",
+      "type": "japan-released",
+      "titleKo": "제일복권 귀멸의 칼날 ～남매의 오니～",
+      "titleJp": "一番くじ 鬼滅の刃 ～兄妹の鬼～",
+      "franchiseKo": "귀멸의 칼날",
+      "summary": "일본 발매일이 되어 발매중으로 전환됐습니다.",
+      "before": "발매예정 · 2026.12.21",
+      "after": "발매중 · 2026.12.21",
+      "sourceUrl": "https://1kuji.com/products/kimetsu31",
+      "sequence": 47
+    },
     {
       "id": "7a26211add50d67e466ee5d8",
       "transition": "7a26211add50d67e466ee5d8",
