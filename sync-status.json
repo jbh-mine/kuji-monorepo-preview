@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2027-01-01T10:03:48+09:00",
+  "checkedAt": "2027-01-01T17:10:13+09:00",
   "lastSuccessAt": "2026-12-17T10:03:57+09:00",
   "status": "partial",
   "checked": 46,
   "released": 25,
   "upcoming": 21,
-  "added": 5,
-  "updated": 0,
+  "added": 0,
+  "updated": 5,
   "failed": 2,
   "errors": [
     {
@@ -17,7 +17,7 @@
   ],
   "discovery": {
     "checkedPages": 6,
-    "found": 5,
+    "found": 0,
     "deferred": 0
   },
   "schedule": {
@@ -27,7 +27,7 @@
   },
   "korea": {
     "status": "failed",
-    "checkedAt": "2027-01-01T10:04:43+09:00",
+    "checkedAt": "2027-01-01T17:11:37+09:00",
     "lastSuccessAt": "2026-11-06T10:04:35+09:00",
     "confirmed": 15,
     "unconfirmed": 31,
@@ -45,23 +45,11 @@
   },
   "translation": {
     "language": "ko",
-    "pending": 6,
+    "pending": 3,
     "requests": 28,
     "cacheHits": 208,
-    "failedRequests": 28,
+    "failedRequests": 6,
     "errors": [
-      {
-        "code": "invalid_response"
-      },
-      {
-        "code": "invalid_response"
-      },
-      {
-        "code": "invalid_response"
-      },
-      {
-        "code": "invalid_response"
-      },
       {
         "code": "invalid_response"
       },
