@@ -1,8 +1,23 @@
 {
   "version": 1,
   "startedAt": "2026-11-02T17:27:34+09:00",
-  "updatedAt": "2027-01-01T17:11:40+09:00",
+  "updatedAt": "2027-01-02T10:04:25+09:00",
   "events": [
+    {
+      "id": "fd14309c20fbe568ada110c6",
+      "transition": "fd14309c20fbe568ada110c6",
+      "at": "2027-01-02T10:04:25+09:00",
+      "code": "AUTO_DB_FA3_FFFF89190D",
+      "type": "korea-date",
+      "titleKo": "제일복권 드래곤볼 판타스틱 어드벤처 3",
+      "titleJp": "一番くじ ドラゴンボール Fantastic Adventure 3",
+      "franchiseKo": "드래곤볼",
+      "summary": "한국 일정이 처음 확인됐습니다.",
+      "before": "미확인",
+      "after": "이치방쿠지 공식 직영점 · 발매일 2026.12.30",
+      "sourceUrl": "https://x.com/ICHIBAN_KUJI_/status/2137762907551101036",
+      "sequence": 61
+    },
     {
       "id": "b9f837cd04abbfd74f16e8a6",
       "transition": "b9f837cd04abbfd74f16e8a6",
